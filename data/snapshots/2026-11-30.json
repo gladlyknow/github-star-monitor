@@ -1,0 +1,941 @@
+{
+  "captured_at": "2026-11-30T09:52:55.067522+00:00",
+  "repositories": [
+    {
+      "id": 1469344551,
+      "name": "Marvisak/VIctory",
+      "url": "https://github.com/Marvisak/VIctory",
+      "stars": 14496,
+      "description": "An attempt at running GTA VI on PC",
+      "language": "Rust",
+      "readme_excerpt": "Runs Grand Theft Auto VI (Xbox Series X|S) natively on Windows, from files",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 268,
+        "hours": 25.09,
+        "rate": 0.018836097835254428
+      }
+    },
+    {
+      "id": 1472451283,
+      "name": "trustno1-coder/VIctory-NVIDIA",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "stars": 10036,
+      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+      "language": "Rust",
+      "readme_excerpt": "Reporting a problem?** Please attach **both** logs from the run that went",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 2448,
+        "hours": 25.09,
+        "rate": 0.32261465471797574
+      }
+    },
+    {
+      "id": 1471624301,
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "stars": 3910,
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "language": "TypeScript",
+      "readme_excerpt": "English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 768,
+        "hours": 25.09,
+        "rate": 0.24443029917250159
+      }
+    },
+    {
+      "id": 1471422729,
+      "name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "stars": 3891,
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "language": "Python",
+      "readme_excerpt": "AI where it doesn't belong: bare metal, Ring `-1` hypervisors, and Linux kernel eBPF.",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 631,
+        "hours": 25.09,
+        "rate": 0.19355828220858895
+      }
+    },
+    {
+      "id": 1472124387,
+      "name": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "stars": 3768,
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "language": "Swift",
+      "readme_excerpt": "基于 Swift 与 Objective-C 构建 · 支持简体中文、繁體中文、英文、日文、韩文与阿拉伯文 · 通过本机虚拟外设实现外设级定位注入",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 880,
+        "hours": 25.09,
+        "rate": 0.3047091412742382
+      }
+    },
+    {
+      "id": 1469441675,
+      "name": "ProjectLeonida/mandy",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "stars": 3629,
+      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "language": "Python",
+      "readme_excerpt": "Leonida runs the Xbox Series version of Grand Theft Auto VI on a Windows PC. The console's CPU is x86-64 like a",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 259,
+        "hours": 25.09,
+        "rate": 0.0768545994065282
+      }
+    },
+    {
+      "id": 1470579726,
+      "name": "fxceless/victory-fork",
+      "url": "https://github.com/fxceless/victory-fork",
+      "stars": 3397,
+      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+      "language": "Rust",
+      "readme_excerpt": "As of 27 November 2026 this repository is based on",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 8,
+        "hours": 25.09,
+        "rate": 0.002360578341693715
+      }
+    },
+    {
+      "id": 1473500322,
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "stars": 2647,
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "language": "Python",
+      "readme_excerpt": "I remove people's data from data brokers. It is one of my main part-time jobs, and it has been a wild ride.",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 1151,
+        "hours": 25.09,
+        "rate": 0.7693850267379679
+      }
+    },
+    {
+      "id": 1468649172,
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "stars": 2569,
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "language": "JavaScript",
+      "readme_excerpt": "No more \"almost works\" agentic coding",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 589,
+        "hours": 25.09,
+        "rate": 0.29747474747474745
+      }
+    },
+    {
+      "id": 1474596017,
+      "name": "Leaf82770/windows-mica-backdrop-customizer",
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+      "stars": 1903,
+      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+      "language": "C#",
+      "readme_excerpt": "Windows Mica Backdrop Customizer** is a free, open-source Windows 11 desktop customization tool that brings modern Mica, Acrylic, and translucent backdrop effects to traditional Win32 application windows. Personalize your desktop appearance through a",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 103,
+        "hours": 25.09,
+        "rate": 0.05722222222222222
+      }
+    },
+    {
+      "id": 1474578991,
+      "name": "quartzdev666/windows-pdf-editor",
+      "url": "https://github.com/quartzdev666/windows-pdf-editor",
+      "stars": 1855,
+      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+      "language": "Python",
+      "readme_excerpt": "Windows PDF Editor & Page Organizer is a free, open-source PDF editing application for Windows that makes managing PDF documents simple.** Merge PDF files, split documents, rotate pages, crop margins, and rearrange page layouts using an intuitive vis",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 82,
+        "hours": 25.09,
+        "rate": 0.046249294980259446
+      }
+    },
+    {
+      "id": 1474601482,
+      "name": "Codelab781/windows-clipboard-sync-manager",
+      "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+      "stars": 1836,
+      "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+      "language": "C#",
+      "readme_excerpt": "A free, open-source Windows clipboard manager that keeps your copied text, images, and files synchronized across devices.** Organize clipboard history, retrieve previous copies, and share content between computers with an intuitive desktop interface ",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 111,
+        "hours": 25.09,
+        "rate": 0.06434782608695652
+      }
+    },
+    {
+      "id": 1469938415,
+      "name": "ZigZagBoi1/ScarlettPort",
+      "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+      "stars": 1773,
+      "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+      "language": "Rust",
+      "readme_excerpt": "Run your own Xbox Series X|S dump on a Windows PC. Its own runtime, its own launcher.",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 140,
+        "hours": 25.09,
+        "rate": 0.08573178199632578
+      }
+    },
+    {
+      "id": 1474586742,
+      "name": "hollow-445/windows-keyboard-manager",
+      "url": "https://github.com/hollow-445/windows-keyboard-manager",
+      "stars": 1759,
+      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+      "language": "Haskell",
+      "readme_excerpt": "Take complete control of your keyboard with a powerful, free and open-source keyboard remapping tool for Windows.** Create custom keyboard layouts, programmable layers, advanced key combinations and intelligent tap-hold actions without needing to wri",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 94,
+        "hours": 25.09,
+        "rate": 0.05645645645645646
+      }
+    },
+    {
+      "id": 1474608806,
+      "name": "Quill400/windows-image-viewer",
+      "url": "https://github.com/Quill400/windows-image-viewer",
+      "stars": 1733,
+      "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+      "language": "C++",
+      "readme_excerpt": "Windows Image Viewer & Photo Manager is a fast, lightweight, free, and open-source desktop image viewer for Windows.** Browse photos, navigate folders, edit images, organize files, and optionally play videos through a clean graphical interface withou",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 113,
+        "hours": 25.09,
+        "rate": 0.06975308641975309
+      }
+    },
+    {
+      "id": 1474593596,
+      "name": "riveran0226/windows-explorer-blur-mica",
+      "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
+      "stars": 1671,
+      "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+      "language": "C++",
+      "readme_excerpt": "Windows Explorer Blur & Mica is a free, open-source Windows desktop customization tool that transforms the appearance of File Explorer with modern Acrylic, Mica, transparency, and background blur effects.** Designed for Windows 10 and Windows 11 user",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 112,
+        "hours": 25.09,
+        "rate": 0.0718409236690186
+      }
+    },
+    {
+      "id": 1474599413,
+      "name": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+      "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
+      "stars": 1659,
+      "description": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
+      "language": "C++",
+      "readme_excerpt": "Control multiple computers using a single keyboard and mouse with free, open-source KVM software.** Turn your Windows PC into a seamless multi-computer workstation, share input across Windows, macOS and Linux, and move between desktops without purcha",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 108,
+        "hours": 25.09,
+        "rate": 0.06963249516441006
+      }
+    },
+    {
+      "id": 1469328448,
+      "name": "peak85-sketch/stardew-valley-mod-manager",
+      "url": "https://github.com/peak85-sketch/stardew-valley-mod-manager",
+      "stars": 1539,
+      "description": "Free open-source Stardew Valley mod manager for Windows with SMAPI support, mod updates and custom profiles.",
+      "language": "C#",
+      "readme_excerpt": "Stardew Valley Mod Manager is a free, open-source desktop application for organizing, managing and updating Stardew Valley mods on Windows.** Built for players who want an easier modding experience, it brings SMAPI integration, mod update checking an",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 128,
+        "hours": 25.09,
+        "rate": 0.09071580439404678
+      }
+    },
+    {
+      "id": 1474584825,
+      "name": "flint63-code/gitdesk-windows",
+      "url": "https://github.com/flint63-code/gitdesk-windows",
+      "stars": 1533,
+      "description": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
+      "language": "C#",
+      "readme_excerpt": "A modern graphical Git client for Windows developers.",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 107,
+        "hours": 25.09,
+        "rate": 0.07503506311360449
+      }
+    },
+    {
+      "id": 1469335791,
+      "name": "umbradev315/ffmpeg-video-audio-converter",
+      "url": "https://github.com/umbradev315/ffmpeg-video-audio-converter",
+      "stars": 1460,
+      "description": "Free open-source FFmpeg GUI for Windows to convert video and audio, batch process media, and analyze quality.",
+      "language": "Kotlin",
+      "readme_excerpt": "Convert, process, and analyze multimedia files with the power of FFmpeg through an intuitive Windows desktop application.",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 132,
+        "hours": 25.09,
+        "rate": 0.09939759036144578
+      }
+    },
+    {
+      "id": 1474611005,
+      "name": "nocta1554/windows-video-downloader-gui",
+      "url": "https://github.com/nocta1554/windows-video-downloader-gui",
+      "stars": 1437,
+      "description": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
+      "language": "C++",
+      "readme_excerpt": "Windows Video Downloader GUI** is a free, open-source desktop application for downloading YouTube videos, extracting audio, and saving online media from websites supported by yt-dlp. Enjoy a straightforward Windows graphical interface with format sel",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 114,
+        "hours": 25.09,
+        "rate": 0.08616780045351474
+      }
+    },
+    {
+      "id": 1468767195,
+      "name": "zortos293/XSEmu",
+      "url": "https://github.com/zortos293/XSEmu",
+      "stars": 1423,
+      "description": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+      "language": "Rust",
+      "readme_excerpt": "A Windows launcher for Xbox Series X|S (GDK) games, with XSEmu Core included.",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 209,
+        "hours": 25.09,
+        "rate": 0.17215815485996705
+      }
+    },
+    {
+      "id": 1474581999,
+      "name": "Loris-593/notebook-fan-control-windows",
+      "url": "https://github.com/Loris-593/notebook-fan-control-windows",
+      "stars": 1417,
+      "description": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
+      "language": "C#",
+      "readme_excerpt": "Notebook Fan Control is a free, open-source Windows laptop fan control application designed to help users manage cooling, customize fan speeds, and maintain better thermal performance.** Configure notebook-specific cooling profiles through a convenie",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 132,
+        "hours": 25.09,
+        "rate": 0.10272373540856031
+      }
+    },
+    {
+      "id": 1469338376,
+      "name": "Umbra9179/clipboard-history-manager-windows",
+      "url": "https://github.com/Umbra9179/clipboard-history-manager-windows",
+      "stars": 1416,
+      "description": "Free open-source Windows clipboard manager with searchable history, image previews, tags, editing and backup.",
+      "language": "C#",
+      "readme_excerpt": "Windows Clipboard History Manager is a free, open-source clipboard manager designed to make copying, finding, editing, and reusing information effortless.** Keep a searchable history of copied text, images, files, and links in a modern Windows deskto",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 142,
+        "hours": 25.09,
+        "rate": 0.11145996860282574
+      }
+    },
+    {
+      "id": 1473475459,
+      "name": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "stars": 1414,
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "language": "Rust",
+      "readme_excerpt": "macOS、Windows、Linux 上的本地媒体下载和管理工具。粘贴一个链接，或者在浏览器里点视频旁边的「下载」，Captae 挑好清晰度、下载、存成好用的文件，放进能搜字幕的素材库；",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 521,
+        "hours": 25.09,
+        "rate": 0.5834266517357223
+      }
+    },
+    {
+      "id": 1474591563,
+      "name": "Riven-639/windows-dwm-blur-glass-customizer",
+      "url": "https://github.com/Riven-639/windows-dwm-blur-glass-customizer",
+      "stars": 1387,
+      "description": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects.",
+      "language": "C++",
+      "readme_excerpt": "Windows DWM Blur & Glass Customizer** is a free, open-source Windows desktop customization utility that brings Aero Glass, Acrylic, Mica, and advanced blur effects to system title bars. Personalize your Windows 10 and Windows 11 desktop with configur",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 148,
+        "hours": 25.09,
+        "rate": 0.11945117029862792
+      }
+    },
+    {
+      "id": 1469320737,
+      "name": "Basil0879/steam-game-idler",
+      "url": "https://github.com/Basil0879/steam-game-idler",
+      "stars": 1385,
+      "description": "Free Steam idler for trading card farming, achievement management, playtime boosting and multi-account automation on Windows.",
+      "language": "TypeScript",
+      "readme_excerpt": "Automate your Steam library. Collect cards, manage achievements, and boost playtime with one convenient desktop application.",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 162,
+        "hours": 25.09,
+        "rate": 0.13246116107931316
+      }
+    },
+    {
+      "id": 1469330932,
+      "name": "solv4626/steam-achievement-manager-windows",
+      "url": "https://github.com/solv4626/steam-achievement-manager-windows",
+      "stars": 1360,
+      "description": "Free open-source Steam Achievement Manager for Windows to manage game achievements and edit Steam game statistics.",
+      "language": "Rust",
+      "readme_excerpt": "A free, open-source Steam Achievement Manager for Windows that lets you manage game achievements, adjust supported Steam game statistics, and review your achievement progress through a convenient desktop interface. No command line required.",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 124,
+        "hours": 25.09,
+        "rate": 0.10032362459546926
+      }
+    },
+    {
+      "id": 1474605762,
+      "name": "leaf7684/windows-modern-media-player",
+      "url": "https://github.com/leaf7684/windows-modern-media-player",
+      "stars": 1310,
+      "description": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
+      "language": "C#",
+      "readme_excerpt": "Modern Windows Media Player is a free, open-source video and audio player for Windows 10 and Windows 11.** Built around VLC playback technology and a clean Windows interface, it makes watching movies, listening to music, streaming network media, and ",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 174,
+        "hours": 25.09,
+        "rate": 0.15316901408450703
+      }
+    },
+    {
+      "id": 1474580438,
+      "name": "Ash793318/windows-hardware-monitor",
+      "url": "https://github.com/Ash793318/windows-hardware-monitor",
+      "stars": 1308,
+      "description": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
+      "language": "C#",
+      "readme_excerpt": "Windows Hardware Monitor is a free, open-source PC hardware monitoring application for Windows that gives you a clear view of your computer's temperatures, fan speeds, voltages, clock speeds, and component utilization.** Monitor CPU, GPU, motherboard",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 158,
+        "hours": 25.09,
+        "rate": 0.1373913043478261
+      }
+    },
+    {
+      "id": 1474588528,
+      "name": "Red2076-arch/waifu2x-image-upscaler-windows",
+      "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+      "stars": 1288,
+      "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+      "language": "C++",
+      "readme_excerpt": "Waifu2x AI Image Upscaler for Windows** is a free, open-source AI image enhancement and photo upscaling application that uses deep learning to enlarge images, reduce noise, and recover visual details. Designed for anime artwork, illustrations, digita",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 172,
+        "hours": 25.09,
+        "rate": 0.15412186379928317
+      }
+    },
+    {
+      "id": 1469332110,
+      "name": "kai415-debug/ffmpeg-video-audio-converter",
+      "url": "https://github.com/kai415-debug/ffmpeg-video-audio-converter",
+      "stars": 1287,
+      "description": "Free Windows FFmpeg GUI for video and audio conversion, batch transcoding, and multimedia format encoding.",
+      "language": "C++",
+      "readme_excerpt": "FFmpeg Video & Audio Converter is a free, open-source Windows desktop application for converting video and audio files without complicated commands.** Powered by FFmpeg and built with a convenient graphical interface, it makes multimedia conversion, ",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 153,
+        "hours": 25.09,
+        "rate": 0.1349206349206349
+      }
+    },
+    {
+      "id": 1469333130,
+      "name": "Nebula4207/av1-video-encoder-gui",
+      "url": "https://github.com/Nebula4207/av1-video-encoder-gui",
+      "stars": 1265,
+      "description": "Free Windows AV1 video encoder GUI for aomenc, rav1e, SVT-AV1, NVENC, Quick Sync and VP9 with parallel encoding.",
+      "language": "C#",
+      "readme_excerpt": "AV1 Video Encoder GUI is a free, open-source Windows desktop application for high-quality AV1 video encoding, video compression, and format conversion.** Use powerful encoders like SVT-AV1, rav1e, aomenc, NVIDIA NVENC, and Intel Quick Sync through an",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 159,
+        "hours": 25.09,
+        "rate": 0.1437613019891501
+      }
+    },
+    {
+      "id": 1472319077,
+      "name": "lsernau/grh-lean",
+      "url": "https://github.com/lsernau/grh-lean",
+      "stars": 1215,
+      "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
+      "language": "Lean",
+      "readme_excerpt": "GRH for Dirichlet L-functions, in Lean 4",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 51,
+        "hours": 25.09,
+        "rate": 0.04381443298969072
+      }
+    },
+    {
+      "id": 1472898329,
+      "name": "DoubleGhosty/cool_fox",
+      "url": "https://github.com/DoubleGhosty/cool_fox",
+      "stars": 1205,
+      "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+      "language": "Rust",
+      "readme_excerpt": "Experimental compatibility layer and shader translation runtime for running Xbox Series (Scarlett / GDK) x64 executables natively on Windows D3D12 (AMD Radeon and NVIDIA GeForce).",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 57,
+        "hours": 25.09,
+        "rate": 0.04965156794425087
+      }
+    },
+    {
+      "id": 1469319174,
+      "name": "olive527/steam-library-manager-windows",
+      "url": "https://github.com/olive527/steam-library-manager-windows",
+      "stars": 1186,
+      "description": "Free Windows game library manager and backup tool for Steam, Origin and Ubisoft Connect with multi-library support.",
+      "language": "C#",
+      "readme_excerpt": "Steam Library Manager is a free, open-source Windows desktop application for organizing, transferring, backing up and restoring PC game libraries.** Manage Steam, Origin and Uplay games from one convenient graphical interface without using the comman",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 165,
+        "hours": 25.09,
+        "rate": 0.1616062683643487
+      }
+    },
+    {
+      "id": 1473445698,
+      "name": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "stars": 1097,
+      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "language": "Rust",
+      "readme_excerpt": "tdl-next** ships the **`tdln`** CLI for downloading, uploading, forwarding, streaming, and exporting Telegram media from your terminal. It is a clean-room Rust rewrite inspired by [iyear/tdl](https://github.com/iyear/tdl) and coexists side by side wi",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1469678325,
+      "name": "linjiejim/ohmwork",
+      "url": "https://github.com/linjiejim/ohmwork",
+      "stars": 977,
+      "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
+      "language": "TypeScript",
+      "readme_excerpt": "交互式电子电路学堂：每个概念配一个能拖、能调、会动的小实验。从电压电流讲到传感器、射频和 PCB 设计，零基础可以按顺序学，有经验的人可以按章节回来温习。",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1473898691,
+      "name": "ZiZc3/VI-Patch",
+      "url": "https://github.com/ZiZc3/VI-Patch",
+      "stars": 932,
+      "description": "VI patches for PS5",
+      "language": "C",
+      "readme_excerpt": "VI-Patch is a set of patches for Grand Theft Auto VI. Use them with [PS Patch System](https://github.com/illusionyy/ps-patch-system), or with the **VI-Patch Payload**.",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1468140561,
+      "name": "chanke17/KuroCat",
+      "url": "https://github.com/chanke17/KuroCat",
+      "stars": 898,
+      "description": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
+      "language": "C++",
+      "readme_excerpt": "Ultra-Lightweight Native Desktop Cat Pet · Full-State Keyboard & Mouse Overlay (macOS / Windows / Linux / UOS)",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1459971684,
+      "name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "stars": 11770,
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+      "language": "Rust",
+      "readme_excerpt": "Migrate your app to Rust, and check it still behaves the same.",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 494,
+        "hours": 25.09,
+        "rate": 0.043809861653068466
+      }
+    },
+    {
+      "id": 1458720005,
+      "name": "Hut-hzf/ung220z-tool",
+      "url": "https://github.com/Hut-hzf/ung220z-tool",
+      "stars": 6288,
+      "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+      "language": "Python",
+      "readme_excerpt": "光猫（ONT）凭据自查工具箱：**UNG220Z 一键提取**，另含多厂商适配包 `ontkit`",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 165,
+        "hours": 25.09,
+        "rate": 0.026947574718275354
+      }
+    },
+    {
+      "id": 1457362196,
+      "name": "CzzzzzzJ/mdldm-maitian",
+      "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
+      "stars": 2479,
+      "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
+      "language": "JavaScript",
+      "readme_excerpt": "一句话**：麦田是 Agent 驱动的自媒体发布工作台——你对 AI 说一句「整理发布」，一期视频填好七个平台，数据每天自己回来。",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 61,
+        "hours": 25.09,
+        "rate": 0.025227460711331678
+      }
+    },
+    {
+      "id": 1457509118,
+      "name": "haziqahmedqasmi/PeakCut",
+      "url": "https://github.com/haziqahmedqasmi/PeakCut",
+      "stars": 2062,
+      "description": "AI clipping for long videos and live streams. Self-hosted, bring your own AI key.",
+      "language": "Python",
+      "readme_excerpt": "Turn long videos and live streams into captioned vertical clips, ready to post. Free and open source: run it on",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 31,
+        "hours": 25.09,
+        "rate": 0.015263417035942885
+      }
+    },
+    {
+      "id": 1463963309,
+      "name": "iamajmeena/neonclipping",
+      "url": "https://github.com/iamajmeena/neonclipping",
+      "stars": 3112,
+      "description": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
+      "language": "Python",
+      "readme_excerpt": "Paste a link. Get captioned 9:16 clips in about two minutes. Free, local, open-source.",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 68,
+        "hours": 25.09,
+        "rate": 0.022339027595269383
+      }
+    },
+    {
+      "id": 1460417668,
+      "name": "sybil-solutions/inference-optimisation-skill",
+      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+      "stars": 2986,
+      "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+      "language": "Python",
+      "readme_excerpt": "An agent skill for **hill-climbing the speed of a local LLM server** on any hardware and any quantization. It covers:",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 51,
+        "hours": 25.09,
+        "rate": 0.01737649063032368
+      }
+    },
+    {
+      "id": 1459063723,
+      "name": "joshpuckett/allo",
+      "url": "https://github.com/joshpuckett/allo",
+      "stars": 1712,
+      "description": "Allo is your friendly neighborhood typeface, free and open source",
+      "language": "Python",
+      "readme_excerpt": "Allo is your friendly neighborhood typeface. It’s variable in weight and roundness, with proportions and curves",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 22,
+        "hours": 25.09,
+        "rate": 0.01301775147928994
+      }
+    },
+    {
+      "id": 1460149071,
+      "name": "chuanqisun/spaceship",
+      "url": "https://github.com/chuanqisun/spaceship",
+      "stars": 1145,
+      "description": "Steer ideas like a space pilot!",
+      "language": "HTML",
+      "readme_excerpt": "Watch on [Instagram](https://www.instagram.com/reels/DfyQPhFtW-z/) and [YouTube](https://www.youtube.com/watch?v=3WmNLWUmcnY). You can try the simulator at [https://chuanqisun.github.io/spaceship/](https://chuanqisun.github.io/spaceship/) with the op",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 4,
+        "hours": 25.09,
+        "rate": 0.0035056967572304996
+      }
+    },
+    {
+      "id": 1459700211,
+      "name": "siliconjungle/shapeshift-labs-ink-studio",
+      "url": "https://github.com/siliconjungle/shapeshift-labs-ink-studio",
+      "stars": 1450,
+      "description": "Sculpting, animation and simulation toolkit for pixel-art Gaussian splats",
+      "language": "JavaScript",
+      "readme_excerpt": "A JavaScript toolkit for sculpting signed-distance solids, baking them into pixel-art Gaussian splats, and making them move, react, break, grow and remember what happened to them. Use it from Node, drive it through the `ink-studio` command, or embed ",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 46,
+        "hours": 25.09,
+        "rate": 0.03276353276353276
+      }
+    },
+    {
+      "id": 1461522454,
+      "name": "Lemxy/WinRust",
+      "url": "https://github.com/Lemxy/WinRust",
+      "stars": 1800,
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "language": "Rust",
+      "readme_excerpt": "Read this first.** WinRust turns off Windows Search, hides the taskbar and can turn off Explorer as the shell. The exe is not code-signed, so SmartScreen will warn you. A restore point is created before install, but try it on a spare machine or a VM ",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 57,
+        "hours": 25.09,
+        "rate": 0.03270223752151463
+      }
+    },
+    {
+      "id": 1457919852,
+      "name": "n4ze3m/tiny-voca",
+      "url": "https://github.com/n4ze3m/tiny-voca",
+      "stars": 950,
+      "description": "A 4.5M-parameter two-voice English text-to-speech model, trained from scratch",
+      "language": "Python",
+      "readme_excerpt": "tiny-voca is a small English text-to-speech model. It has two voices, 4.5M",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 8,
+        "hours": 25.09,
+        "rate": 0.008492569002123142
+      }
+    },
+    {
+      "id": 1458292408,
+      "name": "yetanotherbrowser/yab",
+      "url": "https://github.com/yetanotherbrowser/yab",
+      "stars": 881,
+      "description": "Yab, yet another browser: a fast native macOS browser with an iPhone and Android companion",
+      "language": "Swift",
+      "readme_excerpt": "Yet another browser. A small, quiet browser for the Mac, with an app for iPhone.",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 6,
+        "hours": 25.09,
+        "rate": 0.006857142857142857
+      }
+    },
+    {
+      "id": 1460180740,
+      "name": "boringmarketer/boring-marketing-skills",
+      "url": "https://github.com/boringmarketer/boring-marketing-skills",
+      "stars": 922,
+      "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
+      "language": "Python",
+      "readme_excerpt": "Free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep pack for local businesses and the people who market them.",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 19,
+        "hours": 25.09,
+        "rate": 0.021040974529346623
+      }
+    },
+    {
+      "id": 1464126198,
+      "name": "MSNightmare/FastUnlock",
+      "url": "https://github.com/MSNightmare/FastUnlock",
+      "stars": 768,
+      "description": "FastUnlock : Windows Narrator LockScreen Bypass 0day Vulnerability",
+      "language": null,
+      "readme_excerpt": "FastUnlock : Windows Narrator LockScreen Bypass 0day Vulnerability",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1460965754,
+      "name": "0xkaka/homeport",
+      "url": "https://github.com/0xkaka/homeport",
+      "stars": 777,
+      "description": "",
+      "language": "HTML",
+      "readme_excerpt": "一句话：让 Claude、Google、Stripe 这些网站，在你所有设备上都看到同一个“住宅 IP”。",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1457605310,
+      "name": "mankidev/antialgorithm",
+      "url": "https://github.com/mankidev/antialgorithm",
+      "stars": 1031,
+      "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
+      "language": "Python",
+      "readme_excerpt": "Agent skill for creative work: names, story, game ideas, posters, UI. It makes the model name its first, most average pick, then move away from it for a reason taken from the project.",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 49,
+        "hours": 25.09,
+        "rate": 0.04989816700610998
+      }
+    },
+    {
+      "id": 1458303867,
+      "name": "nilbuild/stick-scene",
+      "url": "https://github.com/nilbuild/stick-scene",
+      "stars": 726,
+      "description": "Skill to draw stick figure animated visuals",
+      "language": "JavaScript",
+      "readme_excerpt": "Skill to make your agent draw little stick-figure scenes that show what your product does.",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "ok",
+        "gain": 6,
+        "hours": 25.09,
+        "rate": 0.008333333333333333
+      }
+    },
+    {
+      "id": 1459020341,
+      "name": "YellowLaborerMarket/Gemini-Config-Checker-",
+      "url": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
+      "stars": 256,
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "language": "Makefile",
+      "readme_excerpt": "Find proxy configs that actually get you into **Google AI Studio and Gemini**, by testing each one the way a person would: in a",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1459019243,
+      "name": "weightcashiercupola/Gemini-Config-Checker-",
+      "url": "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
+      "stars": 255,
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "language": "Makefile",
+      "readme_excerpt": "Find proxy configs that actually get you into **Google AI Studio and Gemini**, by testing each one the way a person would: in a",
+      "captured_at": "2026-11-30T09:52:55.067522+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    }
+  ]
+}
