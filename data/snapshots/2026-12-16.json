@@ -1,0 +1,935 @@
+{
+  "captured_at": "2026-12-16T12:25:38.228471+00:00",
+  "repositories": [
+    {
+      "id": 1489890511,
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "stars": 14426,
+      "description": "Open an app. You're in iOS.",
+      "language": "C++",
+      "readme_excerpt": "Run unmodified iOS natively on Android, inside an ordinary app.<br",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1497050842,
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "stars": 13370,
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "language": "Python",
+      "readme_excerpt": "Freefall is a voice and screen agent for macOS that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen and your voice, starts acting while you are still talking, and hands",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1491559010,
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "stars": 7078,
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "language": "Python",
+      "readme_excerpt": "One command checks your device, picks the best of hundreds of ranked models (uncensored builds next to the makers' originals), installs and tunes it. On a phone you get the exact file and 4 steps, and every model is on <a href=\"https://0xcodila.com/u",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1490501084,
+      "name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "stars": 4024,
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "language": "Python",
+      "readme_excerpt": "The core math behind quant trading bots, in one repo.** 10 levels, 50 formulas. For every formula you get:",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1489850156,
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "stars": 3500,
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "language": "TypeScript",
+      "readme_excerpt": "一张设定图，47 个图层。打开摄像头，试试转头、眨眼和微笑，让语核酱跟着你动。",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1491482026,
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "stars": 3021,
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "language": "Python",
+      "readme_excerpt": "[🔑 Providers](providers/README.md)** &nbsp;·&nbsp;",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1492178819,
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "stars": 2836,
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "language": "Python",
+      "readme_excerpt": "English · [简体中文](docs/i18n/zh/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md)",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1493371032,
+      "name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "stars": 2165,
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "language": null,
+      "readme_excerpt": "A safe systems programming language with **zero `unsafe`**, typed effects, ownership & value semantics, and a self-hosting compiler.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1492916537,
+      "name": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "stars": 2053,
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "language": "C++",
+      "readme_excerpt": "[Browse all 630 styles on ChatGPT Sites](https://cpp-3d-styles.petergostev.chatgpt.site/)** · [Explore 15 longer films](films/README.md) · [Watch the 20-second demo](https://github.com/petergpt/cpp-3d-styles/releases/download/v1.0.0/demo.mp4)",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1491626650,
+      "name": "anomalyco/tear",
+      "url": "https://github.com/anomalyco/tear",
+      "stars": 1931,
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "language": "TypeScript",
+      "readme_excerpt": "Read https://raw.githubusercontent.com/anomalyco/tear/dev/skills/tear/SKILL.md and follow it. Look for bugs in this repo by writing Tear models. Only track state in a model when necessary; focus on writing quick models to find likely bugs.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1489654190,
+      "name": "facebookresearch/universal-brain",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "stars": 1695,
+      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "language": "Jupyter Notebook",
+      "readme_excerpt": "One foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1496974666,
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "stars": 1634,
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "language": "JavaScript",
+      "readme_excerpt": "The best open-source alternative to OpenAI Skydive",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1493178280,
+      "name": "lostfnm/hotd0g",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "stars": 1571,
+      "description": "",
+      "language": "Objective-C",
+      "readme_excerpt": "Hotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC). (Note: as of writing, Hotd0g is a 0 day. This section will be updated once it is finally fixed.)",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1490508481,
+      "name": "warpdotdev/open-factory-spec",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "stars": 1437,
+      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+      "language": null,
+      "readme_excerpt": "An open specification for defining software factories as code.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1490162767,
+      "name": "maobao-ai/banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "stars": 1309,
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
+      "language": "Python",
+      "readme_excerpt": "简体中文** | [English](README_en.md) | [日本語](README_ja.md)",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1493205784,
+      "name": "51bodila/awesome-chatgpt-trading",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "stars": 1141,
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "language": "Python",
+      "readme_excerpt": "Two paths in one repo: learn quant trading from zero, or trade now with a team of trading agents and GPT-6.3 Astra as the brain. Works with ChatGPT and Codex.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1490952445,
+      "name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "stars": 1086,
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "language": "TypeScript",
+      "readme_excerpt": "Many agent frameworks are built around a single request and response: you prompt, the agent answers, and the process ends. Work that spans hours or days, survives a crash, remembers across sessions, or involves a team of specialists needs more than t",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1493835409,
+      "name": "huami1314/Facet",
+      "url": "https://github.com/huami1314/Facet",
+      "stars": 1059,
+      "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "language": "Swift",
+      "readme_excerpt": "An iOS customization utility for Wallet card artwork, custom app icons, app badges, status bar overrides, camera switches, system tweaks, call recording tones, Shortcuts, and Control Center widgets. Supports **iOS 16.0–27.3 RC**. Developed by [huamid",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1493270971,
+      "name": "ShintoKosei/Opusetta",
+      "url": "https://github.com/ShintoKosei/Opusetta",
+      "stars": 1012,
+      "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+      "language": "Kotlin",
+      "readme_excerpt": "面向 Android 的 LSPosed（API 102）设备地区与环境伪装模块",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1493660300,
+      "name": "zhenbai123/GPT-code-video-skills",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "stars": 990,
+      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "language": "Python",
+      "readme_excerpt": "GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 全平台都适用！",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1490085785,
+      "name": "erick-hj010/vpngate-auto-sub",
+      "url": "https://github.com/erick-hj010/vpngate-auto-sub",
+      "stars": 925,
+      "description": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
+      "language": "Python",
+      "readme_excerpt": "中文 | [English](README.en.md) · 版本 v0.6.0",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1490551785,
+      "name": "Jaksenc/icon-design",
+      "url": "https://github.com/Jaksenc/icon-design",
+      "stars": 891,
+      "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+      "language": "Python",
+      "readme_excerpt": "A single skill for working with product icons in Claude Code, Codex, and Cursor.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1494579297,
+      "name": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "stars": 884,
+      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+      "language": "Python",
+      "readme_excerpt": "🎨 Nano Banana 3 Pixel Character Craft **V2** (`nb3-pixel-character-craft`)",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1491065997,
+      "name": "seek0999v2/Polaris",
+      "url": "https://github.com/seek0999v2/Polaris",
+      "stars": 862,
+      "description": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
+      "language": "JavaScript",
+      "readme_excerpt": "Live item shop, every cosmetic, the island datamined from your own install, sprites, Infinite, patch notes down to the numbers, and your Epic locker lit up across all of it.</p",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1493468849,
+      "name": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "stars": 824,
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "language": "Python",
+      "readme_excerpt": "把 macOS 原生 Gemini.app（任务模式）封装成纯后台、零弹窗的 CLI 与标准 MCP 子代理工具。",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1491887366,
+      "name": "O2eg/prompt-and-agent-engineering",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "stars": 821,
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "language": "Python",
+      "readme_excerpt": "Prompt Engineering and Agentic Software Development",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1493158862,
+      "name": "SamG-Coder/ProcThreeTree",
+      "url": "https://github.com/SamG-Coder/ProcThreeTree",
+      "stars": 802,
+      "description": "",
+      "language": "JavaScript",
+      "readme_excerpt": "Every tree comes from a recipe, so you can change its height, age, branches, bark and leaves and keep the result editable. Geometry and textures are generated on your computer. Nothing is uploaded, and there is an [offline version](https://github.com",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1494194672,
+      "name": "lovisdotio/cloud-lab",
+      "url": "https://github.com/lovisdotio/cloud-lab",
+      "stars": 751,
+      "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+      "language": "JavaScript",
+      "readme_excerpt": "A real-time volumetric cloud renderer for WebGL 2. Fly through a seeded formation, move the light across its rim, or take a section through the density field.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1493860624,
+      "name": "Exploit-Garbage/Plumb",
+      "url": "https://github.com/Exploit-Garbage/Plumb",
+      "stars": 739,
+      "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+      "language": "Python",
+      "readme_excerpt": "English | [中文](README-CN.md) | [Official Docs (EN)](https://docs.superhuman.com/@plumb/plumb-official-documentation-english) | [官方中文文档](https://docs.superhuman.com/@plumb/plumb-official-documentation-chinese) | [🤗 Reasoning Traces Dataset](https://hu",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1493713699,
+      "name": "xsser/agx",
+      "url": "https://github.com/xsser/agx",
+      "stars": 681,
+      "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+      "language": "Python",
+      "readme_excerpt": "1-Click AI Setup** — Copy and paste this prompt into **Antigravity, Claude Code, Cursor, or Codex** to install, login, mount the MCP server, and set up Tailscale HTTPS automatically:",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1492318696,
+      "name": "lmdk321321/AI-API-Gateway-Rankings",
+      "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+      "stars": 680,
+      "description": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
+      "language": "HTML",
+      "readme_excerpt": "This ranking covers most of the best-known AI API relays worldwide. Compare pay-as-you-go prices for **GPT 6.2 Sol**, **GPT 6.3 Astra**, and **Claude Opus 5.5**.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1495844566,
+      "name": "ds-kimi/keytremor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "stars": 579,
+      "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+      "language": "Python",
+      "readme_excerpt": "keytremor reads what you type on a MacBook from the laptop's built-in motion sensor.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1496311588,
+      "name": "vanwayplus/open_solved_jepa",
+      "url": "https://github.com/vanwayplus/open_solved_jepa",
+      "stars": 571,
+      "description": "",
+      "language": "Python",
+      "readme_excerpt": "Unofficial Reproduction & Empirical Audit of *\"I Have Solved JEPA / Platonic INTACT\"* (Zero-Template Centered `CKA + Δz`)",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1492224522,
+      "name": "Intelfy-Co/virality-skills",
+      "url": "https://github.com/Intelfy-Co/virality-skills",
+      "stars": 557,
+      "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
+      "language": "Python",
+      "readme_excerpt": "Agent skills for creating Roblox thumbnails and remixing game UI with [Intelfy](https://intelfy.co). They work",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1497081023,
+      "name": "IdentityCop/car-negotiation-skill",
+      "url": "https://github.com/IdentityCop/car-negotiation-skill",
+      "stars": 547,
+      "description": "",
+      "language": null,
+      "readme_excerpt": "A Claude skill that runs a vehicle purchase as a research and email operation instead of a showroom negotiation.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1493426783,
+      "name": "Dgkncn/antigravity-breakarmor",
+      "url": "https://github.com/Dgkncn/antigravity-breakarmor",
+      "stars": 524,
+      "description": "Google Antigravity (AGY) v4.5 一键满血直通部署套件（精简防截断规约 / 三阶段巩固 Hook / 自动更新冻结 / 异步实时健康悬浮窗 / 一键无损回滚） | nnnnbbbplus原创",
+      "language": "Python",
+      "readme_excerpt": "🐦 **有任何问题联系推特：[https://x.com/zixunclub](https://x.com/zixunclub)（`@zixunclub`）",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1495597443,
+      "name": "bharinosha/portfolio-analysis",
+      "url": "https://github.com/bharinosha/portfolio-analysis",
+      "stars": 484,
+      "description": "Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key.",
+      "language": "Python",
+      "readme_excerpt": "Eleven performance metrics on a portfolio you already hold, an efficient frontier",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1491360770,
+      "name": "openface-ai/openface",
+      "url": "https://github.com/openface-ai/openface",
+      "stars": 482,
+      "description": "",
+      "language": "Go",
+      "readme_excerpt": "English | [简体中文](docs/i18n/README.zh-CN.md) | [繁體中文](docs/i18n/README.zh-TW.md) | [Español](docs/i18n/README.es.md) | [हिन्दी](docs/i18n/README.hi.md) | [العربية](docs/i18n/README.ar.md) | [Português](docs/i18n/README.pt-BR.md) | [Русский](docs/i18n/",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1497409915,
+      "name": "icodehq/icode-dive",
+      "url": "https://github.com/icodehq/icode-dive",
+      "stars": 479,
+      "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
+      "language": "Go",
+      "readme_excerpt": "The open-source alternative to OpenAI Skydive — the voice-first, cross-platform computer-use harness.<br/",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1491977655,
+      "name": "ActivistHide/BorderlessGaming-Enhanced",
+      "url": "https://github.com/ActivistHide/BorderlessGaming-Enhanced",
+      "stars": 476,
+      "description": "Unofficial enhanced fork of Borderless Gaming 9.5.9 (GPL-2.0). Rule engine, profiles, HDR10, DPI scaling, anti-cheat safe mode. Windows 10/11 x64, installer and portable ZIP.",
+      "language": null,
+      "readme_excerpt": "Unofficial enhanced fork.** This is a community build of the classic **Borderless Gaming** by *Andrew Sampson / Codeusa*, rebuilt around a rule engine, HDR-aware resizing and a modern UI. Not affiliated with the original author. GPL-2.0, upstream cre",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1481116531,
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "stars": 29284,
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "language": "Rust",
+      "readme_excerpt": "A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1480450111,
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "stars": 7568,
+      "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+      "language": "C++",
+      "readme_excerpt": "WSM brings Mac applications directly to your Windows desktop. Inspired by the app-focused workflow of WSL, it handles macOS setup, startup and background services for you. Open supported Mac apps from WSM, the Start menu or their shortcuts, and use t",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1479971891,
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "stars": 4014,
+      "description": "MCP Filesystem Tools",
+      "language": "Rust",
+      "readme_excerpt": "Expose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix tools. Run each mounted tool as a shell command with nam",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1477558518,
+      "name": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "stars": 3380,
+      "description": "Making things with agents.",
+      "language": "Markdown",
+      "readme_excerpt": "Browse them on [UI Skills](https://www.ui-skills.com/skills/ibelick).",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1481287807,
+      "name": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "stars": 2004,
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "language": "Python",
+      "readme_excerpt": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens, on a single NVIDIA RTX 3060 Ti (8 GB VRAM), by a 14-year-old in Serbia.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1485412935,
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "stars": 7966,
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "readme_excerpt": "Learn through play, and apply your knowledge in realistic interactive game environments.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1477787589,
+      "name": "Futureppo/fuck_baidunetdisk",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "stars": 1714,
+      "description": "去你妈的限速，百度网盘不限速下载！",
+      "language": "Go",
+      "readme_excerpt": "Read before use:** This tool installs a local CA certificate, modifies the client proxy or system hosts, listens on local ports, and terminates/restarts the Baidu Netdisk client process. These are high-privilege, high-risk operations. Be sure to read",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1479797392,
+      "name": "seeARMS/keystone",
+      "url": "https://github.com/seeARMS/keystone",
+      "stars": 1568,
+      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
+      "language": "Python",
+      "readme_excerpt": "A free, virtual AI Key and AI Port for UniFi Protect.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1477246405,
+      "name": "EchoStretch/kstuff-ng",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "stars": 1443,
+      "description": "",
+      "language": "C",
+      "readme_excerpt": "Next-generation PS5 kstuff by EchoStretch and the community, built on sleirsgoevy's original kstuff.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1477883191,
+      "name": "LumineResearch/Lumine2",
+      "url": "https://github.com/LumineResearch/Lumine2",
+      "stars": 2247,
+      "description": "",
+      "language": "Python",
+      "readme_excerpt": "Lumine 2** is an open-source generalist game agent that watches the screen, plays with a keyboard and mouse, and thinks adaptively when needed just like a human. It completes full-length modern AAA games in real time and plays games it never saw duri",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1482853152,
+      "name": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "stars": 3072,
+      "description": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "readme_excerpt": "An Agent Skill for making lit, layered, living pixel art: games, films and seamless loops, stills, posters, UI",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1478103803,
+      "name": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "stars": 1147,
+      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "language": "TypeScript",
+      "readme_excerpt": "Solana, Robinhood Chain, and a spreadsheet become the same kind of sentence.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1481773725,
+      "name": "MiniMax-AI/MiniMax-M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "stars": 1332,
+      "description": "",
+      "language": null,
+      "readme_excerpt": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1478572029,
+      "name": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "stars": 1525,
+      "description": "Honeypots that hack the hacking agent back",
+      "language": "Python",
+      "readme_excerpt": "Honeypots that hack the hacking agent back.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1483794163,
+      "name": "google-deepmind/formal-papers",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "stars": 1647,
+      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "language": "Lean",
+      "readme_excerpt": "Formal Papers** is an open collection of machine-checked mathematical and computer science formalizations in **Lean 4**, built on **PaperLib**, a shared library of reusable definitions, structures, and theorems.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1482299968,
+      "name": "RX-003/g1-multiline-research",
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "stars": 1361,
+      "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "language": "Python",
+      "readme_excerpt": "免责声明**：本项目为技术研究与排错记录，仅适用于你本人拥有的账号与合规支付方式。文中行为都是特定时间点的实测结果，平台策略随时可能变化。不鼓励也不授权任何违反服务条款的使用方式，作者不对使用后果承担责任。不同意请立即停止阅读。",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1477542128,
+      "name": "antfu/img-auto-parallax",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "stars": 1142,
+      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "language": "TypeScript",
+      "readme_excerpt": "An `<img>` drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1477388943,
+      "name": "finiteloop/truss",
+      "url": "https://github.com/finiteloop/truss",
+      "stars": 931,
+      "description": "Truss is a programming language designed for agent-written software",
+      "language": "Rust",
+      "readme_excerpt": "Truss is a programming language optimized for agent-written software. Truss aims to make software more reliable, secure, and performant by embracing the unique strengths of AI agents.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1483184272,
+      "name": "DimitriFourny/vibeOS",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "stars": 1046,
+      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "language": "Rust",
+      "readme_excerpt": "An operating system for arm64, written from scratch in Rust — by language models.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1482049523,
+      "name": "sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "stars": 1295,
+      "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "language": "Python",
+      "readme_excerpt": "English** | [O'zbekcha](README.uz.md) | [Русский](README.ru.md)",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1485318130,
+      "name": "atomsprout/vphone-windows",
+      "url": "https://github.com/atomsprout/vphone-windows",
+      "stars": 2248,
+      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "language": "Swift",
+      "readme_excerpt": "English** | [简体中文](README.zh-CN.md)",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    },
+    {
+      "id": 1478111800,
+      "name": "3kh0/portal-2",
+      "url": "https://github.com/3kh0/portal-2",
+      "stars": 762,
+      "description": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
+      "language": "C++",
+      "readme_excerpt": "An archival mirror of the leaked Portal 2 / Source engine development tree. This archive contains 16,768 files, approximately 2.43 GB uncompressed.",
+      "captured_at": "2026-12-16T12:25:38.228471+00:00",
+      "growth": {
+        "status": "insufficient_history",
+        "gain": null,
+        "rate": null
+      }
+    }
+  ]
+}
